@@ -1,0 +1,11 @@
+name: first_action
+
+on:
+  pull_request:
+
+jobs:
+  hello-job:
+    runs-on: ubutntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Hello ramya mammmmmm......"
