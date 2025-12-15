@@ -5,7 +5,7 @@ on:
 
 jobs:
   hello-job:
-    runs-on: ubutntu-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: echo "Hello ramya mammmmmm......"
