@@ -15,8 +15,8 @@ jobs:
         id: generate
         run: |
           msg="Hello Ramya"
-          echo "message=$msg" >> "GITHUB_OUTPUT"
-          echo "FOO=$msg" >> "GITHUB_ENV"
+          echo "message=$msg" >> "$GITHUB_OUTPUT"
+          echo "FOO=$msg" >> "$GITHUB_ENV"
           echo "Job 1 step completed with message $msg"
       - name: consume environment variables mentioned in above step
         run: |
@@ -30,4 +30,4 @@ jobs:
       - name: consume env
         run: |
           echo "start of job 2 step 1"
-          echo "msg from producer is ${{needs.producer.outputs}}"
+          echo "msg from producer is ${{needs.producer.outputs.message}}"
