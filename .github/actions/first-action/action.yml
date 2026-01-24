@@ -7,5 +7,5 @@ inputs:
 runs:
   using: composite
   steps:
-    - run: print("Hello",inputs.name)
-      shell: python
+    - run: echo "Hello ${{inputs.name}}"
+      shell: bash
