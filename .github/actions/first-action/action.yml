@@ -1,0 +1,11 @@
+name: say Hello
+description: Just to print Hello
+inputs:
+  name:
+    required: true
+    description: "a name of the person you want to greet"
+runs:
+  using: composite
+  steps:
+    - run: print("Hello",inputs.name)
+      shell: python
