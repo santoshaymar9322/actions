@@ -5,3 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo "Hello ramya"
+
+  use-another-action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: ./.github/actions/first-action
+        with:
+          name: "RAMYA"
