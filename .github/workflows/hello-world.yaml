@@ -1,0 +1,7 @@
+name: Hello world
+on: workflow_dispatch
+jobs:
+  say-hello-world:
+    runs-on: ubuntu-24.01
+    steps:
+      - run: echo "Hello ramya"
