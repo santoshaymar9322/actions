@@ -13,6 +13,7 @@ jobs:
           path: output/hello.txt
   download_artifact:
     runs-on: ubuntu-latest
+    needs: upload_artifact
     steps:
       - uses: actions/download-artifact@v4
         with:
