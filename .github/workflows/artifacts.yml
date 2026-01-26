@@ -5,16 +5,16 @@ jobs:
   upload_artifact:
     runs-on: ubuntu-latest
     steps:
-      - run: mkdir -p path/src/hello.txt
-      - run: echo "Hello Ramya" >> path/src/hello.txt
+      - run: mkdir output
+      - run: echo "Hello Ramya" >> output/hello.txt
       - uses: actions/upload-artifact@v4
         with:
-          name: hello_file
-          path: path/src/hello.txt
+          name: output
+          path: output/hello.txt
   download_artifact:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
         with:
-          name: hello_file
-      - run: cat hello_file
+          name: output
+      - run: cat output
